@@ -1,0 +1,6 @@
+{
+  "name": "Mediqueue",
+  "description": "Smart hospital queue management system that reduces patient waiting time by providing real-time queue tracking and estimated waiting time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
